@@ -69,17 +69,3 @@ Simply open `index.html` in your browser.
 Allow camera access when prompted by the browser to enable tracking.
 
 ---
-
-## 👤 Author
-
-**Nehal Mehta**
-
-*Developed as a creative AI + frontend project*
-
----
-
-## 📜 License
-
-This project is open-source and free to use for educational and personal purposes.
-
-Would you like me to help you add a section for "Future Enhancements" like voice interaction or mobile optimization?
